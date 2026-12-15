@@ -66,6 +66,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Candid Health](https://candidhealth.com/) - Automates claim processing and tracks billing activity across a practice.
 - [Keragon](https://www.keragon.com/) - Connects scheduling and intake systems to automate reminders and follow up on missed appointments.
 - [Notable](https://www.notablehealth.com/) - Lets operations teams build automated workflows for patient access and revenue cycle tasks.
+- [PickPDF](https://pickpdf.app/) - Helps staff rewrite intake instructions with on-device AI and add fillable fields to patient forms.
 - [Sully](https://www.sully.ai/) - Suggests medical codes from visit documentation for a billing team to review.
 
 ## Medical Education
