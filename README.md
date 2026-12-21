@@ -73,7 +73,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 
 - [AMBOSS](https://www.amboss.com/us) - Pairs an AI learning mode with a medical reference library and exam question bank.
 - [Full Code](https://fullcodemedical.com/) - Lets learners interview simulated patients and ask a tutor about the case.
-- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Lets clinicians and medical learners query evidence-based condition guides and inspect formulas, cutoffs, and citations for 60 clinical calculators and 52 health quizzes via a zero-auth MCP server across 8 live site languages (plus 7 reference gateways).
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Lets clinicians and students look up clinical topics, methodology dossiers, and formula cutoffs (such as CKD-EPI 2021 eGFR or WHO Asia-Pacific BMI) through an AI assistant via zero-auth Remote MCP, paired with browser-local calculators across 8 live site languages and 7 reference gateways.
 - [SimX](https://www.simxvr.com/) - Uses AI to automate parts of multiplayer clinical scenarios in virtual reality.
 
 ## Contributing
